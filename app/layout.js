@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Worker Task Mock",
+  title: "Worker Task Hub",
   description: "Frontend mock for worker task superapp flows",
 };
 
